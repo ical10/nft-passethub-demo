@@ -1,0 +1,19 @@
+{
+  "name": "my-cool-nft",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "interact-devnet": "hardhat run scripts/interact.js --network passetHub"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@parity/hardhat-polkadot": "^0.2.3"
+  },
+  "dependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0"
+  }
+}
